@@ -32,17 +32,17 @@ def _text(slide, left, top, width, height, lines, size=16, colour=NAVY, bold=Fal
     return box
 
 
-def _new_slide(deck, title):
+def _new_slide(deck, title, disclaimer):
     """Blank slide with a heading and the SIMULATED footer."""
     slide = deck.slides.add_slide(deck.slide_layouts[6])
     _text(slide, Inches(0.5), Inches(0.3), Inches(12.3), Inches(0.7), [title], size=28, bold=True)
     _text(slide, Inches(0.5), Inches(7.0), Inches(12.3), Inches(0.4),
-          [config.DISCLAIMER], size=10, colour=GREY)
+          [disclaimer], size=10, colour=GREY)
     return slide
 
 
 def _scorecard_slide(deck, benchmark):
-    slide = _new_slide(deck, "Scorecard")
+    slide = _new_slide(deck, "Scorecard", config.disclaimer_for(benchmark.company))
     headers = ["KPI", "Company", "Peer Q1", "Median", "Q3", "Percentile",
                "Gap to top quartile", "Position"]
     widths = [3.2, 1.3, 1.1, 1.1, 1.1, 1.1, 1.7, 1.7]
@@ -75,7 +75,10 @@ def _scorecard_slide(deck, benchmark):
 
 
 def _percentile_slide(deck, benchmark):
-    slide = _new_slide(deck, "Performance percentile (higher is better)")
+    slide = _new_slide(
+        deck, "Performance percentile (higher is better)",
+        config.disclaimer_for(benchmark.company),
+    )
     scored = [r for r in benchmark.results if r.kpi.direction != config.CONTEXT]
     scored.sort(key=lambda r: r.percentile)
 
@@ -104,7 +107,9 @@ def build_pptx(benchmark: Benchmark) -> bytes:
     summary = build_summary(benchmark)
     company = benchmark.company
 
-    slide = _new_slide(deck, "Peer benchmark scorecard (simulated data)")
+    disclaimer = config.disclaimer_for(company)
+
+    slide = _new_slide(deck, "Peer benchmark scorecard (simulated peer data)", disclaimer)
     _text(slide, Inches(0.5), Inches(1.6), Inches(12), Inches(3), [
         company["company_name"],
         f"{company['size_band']} company | {company['therapy_area']} | {company['region']}",
@@ -113,7 +118,7 @@ def build_pptx(benchmark: Benchmark) -> bytes:
     _text(slide, Inches(0.5), Inches(4.6), Inches(12), Inches(1.5),
           [summary["headline"]], size=18)
 
-    slide = _new_slide(deck, "Strengths and gaps")
+    slide = _new_slide(deck, "Strengths and gaps", disclaimer)
     _text(slide, Inches(0.5), Inches(1.2), Inches(6), Inches(0.5),
           ["Strengths (top quartile)"], size=18, bold=True)
     _text(slide, Inches(0.5), Inches(1.8), Inches(6), Inches(5),

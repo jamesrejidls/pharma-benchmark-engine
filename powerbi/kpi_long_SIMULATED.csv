@@ -1,0 +1,1081 @@
+﻿company_id,company_name,size_band,therapy_area,region,kpi_key,kpi_name,kpi_unit,kpi_direction,value,data_label
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,79.0,SIMULATED
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.1,SIMULATED
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,39.2,SIMULATED
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,field_force_size,Field force size,reps,context,2186.0,SIMULATED
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,29.5,SIMULATED
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,106.0,SIMULATED
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,12.0,SIMULATED
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,695.0,SIMULATED
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,3.8,SIMULATED
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,22.3,SIMULATED
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,8.6,SIMULATED
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,6.39,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,24.0,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.3,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,26.1,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,field_force_size,Field force size,reps,context,689.0,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,20.6,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,87.0,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,16.1,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,76.0,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,9.0,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,22.1,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,12.4,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.92,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,ai_adoption_score,AI adoption score,points,higher,72.0,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.1,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,47.0,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,field_force_size,Field force size,reps,context,3147.0,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,29.5,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,108.0,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,9.4,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,391.0,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,months_approval_to_launch,Approval to launch,months,lower,5.7,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,16.9,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,rep_turnover_pct,Annual rep turnover,%,lower,6.7,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.68,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,ai_adoption_score,AI adoption score,points,higher,66.0,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.9,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,36.4,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,field_force_size,Field force size,reps,context,841.0,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,30.6,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,100.0,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,14.1,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,76.0,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,months_approval_to_launch,Approval to launch,months,lower,8.0,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,12.9,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,rep_turnover_pct,Annual rep turnover,%,lower,12.5,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.29,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,23.0,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.7,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,36.4,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,field_force_size,Field force size,reps,context,172.0,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,22.2,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,100.0,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,17.9,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,22.0,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,11.7,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,24.0,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,14.7,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.77,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,ai_adoption_score,AI adoption score,points,higher,49.0,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.1,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,36.7,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,field_force_size,Field force size,reps,context,4032.0,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,25.3,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,99.0,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,18.6,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,509.0,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,months_approval_to_launch,Approval to launch,months,lower,5.3,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,20.1,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,rep_turnover_pct,Annual rep turnover,%,lower,10.7,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,5.61,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,ai_adoption_score,AI adoption score,points,higher,78.0,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.7,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,49.9,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,field_force_size,Field force size,reps,context,4074.0,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,38.0,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,102.0,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,16.8,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,411.0,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,months_approval_to_launch,Approval to launch,months,lower,3.7,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,12.5,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,rep_turnover_pct,Annual rep turnover,%,lower,4.0,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,7.25,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,ai_adoption_score,AI adoption score,points,higher,48.0,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.9,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,18.6,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,field_force_size,Field force size,reps,context,2994.0,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,14.1,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,106.0,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,11.6,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,819.0,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,months_approval_to_launch,Approval to launch,months,lower,5.8,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,23.6,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,rep_turnover_pct,Annual rep turnover,%,lower,9.7,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,5.74,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,17.0,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.6,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,23.6,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,field_force_size,Field force size,reps,context,108.0,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,8.8,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,71.0,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,20.1,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,23.0,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,10.7,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,24.2,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,19.1,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.41,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,ai_adoption_score,AI adoption score,points,higher,41.0,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.0,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,24.0,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,field_force_size,Field force size,reps,context,184.0,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,27.0,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,103.0,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,14.8,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,100.0,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,months_approval_to_launch,Approval to launch,months,lower,7.4,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,24.3,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,rep_turnover_pct,Annual rep turnover,%,lower,12.3,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,10.13,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,ai_adoption_score,AI adoption score,points,higher,63.0,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.6,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,32.2,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,field_force_size,Field force size,reps,context,304.0,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,34.6,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,102.0,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,11.9,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,medical_affairs_headcount,Medical affairs headcount,FTE,context,120.0,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,months_approval_to_launch,Approval to launch,months,lower,7.2,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,26.2,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,rep_turnover_pct,Annual rep turnover,%,lower,14.4,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,9.32,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,ai_adoption_score,AI adoption score,points,higher,59.0,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,8.2,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,50.4,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,field_force_size,Field force size,reps,context,4581.0,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,33.1,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,110.0,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,12.5,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,467.0,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,months_approval_to_launch,Approval to launch,months,lower,4.9,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,15.3,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,rep_turnover_pct,Annual rep turnover,%,lower,6.5,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.96,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,ai_adoption_score,AI adoption score,points,higher,24.0,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.2,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,27.9,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,field_force_size,Field force size,reps,context,2803.0,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,12.5,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,115.0,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,12.4,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,145.0,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,months_approval_to_launch,Approval to launch,months,lower,6.6,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,16.6,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,rep_turnover_pct,Annual rep turnover,%,lower,18.4,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.3,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,56.0,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.2,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,36.7,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,field_force_size,Field force size,reps,context,2272.0,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,25.1,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,100.0,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,10.9,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,884.0,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,4.5,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,27.6,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,11.5,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,12.0,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,ai_adoption_score,AI adoption score,points,higher,85.0,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.9,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,48.3,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,field_force_size,Field force size,reps,context,594.0,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,32.9,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,133.0,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,12.6,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,80.0,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,months_approval_to_launch,Approval to launch,months,lower,5.9,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,18.4,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,rep_turnover_pct,Annual rep turnover,%,lower,12.0,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.76,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,ai_adoption_score,AI adoption score,points,higher,21.0,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.6,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,26.2,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,field_force_size,Field force size,reps,context,127.0,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,17.5,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,85.0,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,19.9,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,12.0,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,months_approval_to_launch,Approval to launch,months,lower,10.1,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,21.7,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,rep_turnover_pct,Annual rep turnover,%,lower,23.2,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,1.89,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,ai_adoption_score,AI adoption score,points,higher,33.0,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.1,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,19.3,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,field_force_size,Field force size,reps,context,295.0,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,11.5,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,74.0,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,18.5,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,71.0,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,months_approval_to_launch,Approval to launch,months,lower,10.0,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,18.8,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,rep_turnover_pct,Annual rep turnover,%,lower,20.0,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.26,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,24.0,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.3,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,36.7,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,field_force_size,Field force size,reps,context,289.0,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,26.8,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,94.0,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,20.8,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,31.0,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,9.4,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,15.8,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,14.1,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.56,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,ai_adoption_score,AI adoption score,points,higher,69.0,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.3,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,51.9,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,field_force_size,Field force size,reps,context,2432.0,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,37.0,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,103.0,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,13.4,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,686.0,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,months_approval_to_launch,Approval to launch,months,lower,3.5,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,20.0,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,rep_turnover_pct,Annual rep turnover,%,lower,8.8,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,8.06,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,ai_adoption_score,AI adoption score,points,higher,55.0,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.2,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,39.0,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,field_force_size,Field force size,reps,context,320.0,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,20.7,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,94.0,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,13.2,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,174.0,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,months_approval_to_launch,Approval to launch,months,lower,6.2,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,23.3,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,rep_turnover_pct,Annual rep turnover,%,lower,12.5,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,9.03,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,76.0,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.9,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,50.9,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,field_force_size,Field force size,reps,context,1184.0,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,37.2,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,110.0,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,16.5,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,328.0,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,7.3,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,21.7,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,12.4,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,6.94,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,ai_adoption_score,AI adoption score,points,higher,67.0,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.0,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,43.6,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,field_force_size,Field force size,reps,context,417.0,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,38.2,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,112.0,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,14.1,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,medical_affairs_headcount,Medical affairs headcount,FTE,context,145.0,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,months_approval_to_launch,Approval to launch,months,lower,5.8,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,17.2,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,rep_turnover_pct,Annual rep turnover,%,lower,12.1,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,10.02,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,ai_adoption_score,AI adoption score,points,higher,74.0,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.1,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,57.7,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,field_force_size,Field force size,reps,context,2738.0,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,36.8,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,108.0,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,13.8,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,467.0,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,months_approval_to_launch,Approval to launch,months,lower,2.8,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,17.3,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,rep_turnover_pct,Annual rep turnover,%,lower,9.8,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,8.24,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,ai_adoption_score,AI adoption score,points,higher,73.0,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.5,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,43.5,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,field_force_size,Field force size,reps,context,1394.0,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,29.3,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,124.0,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,13.7,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,261.0,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,months_approval_to_launch,Approval to launch,months,lower,3.3,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,17.6,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,rep_turnover_pct,Annual rep turnover,%,lower,15.6,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,7.24,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,ai_adoption_score,AI adoption score,points,higher,91.0,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.2,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,58.1,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,field_force_size,Field force size,reps,context,1665.0,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,40.5,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,133.0,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,9.7,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,465.0,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,months_approval_to_launch,Approval to launch,months,lower,3.8,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,22.2,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,rep_turnover_pct,Annual rep turnover,%,lower,8.2,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,10.13,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,ai_adoption_score,AI adoption score,points,higher,37.0,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.7,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,26.1,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,field_force_size,Field force size,reps,context,113.0,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,22.6,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,107.0,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,20.0,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,16.0,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,months_approval_to_launch,Approval to launch,months,lower,9.6,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,15.0,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,rep_turnover_pct,Annual rep turnover,%,lower,21.9,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.82,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,ai_adoption_score,AI adoption score,points,higher,24.0,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.4,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,12.7,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,field_force_size,Field force size,reps,context,819.0,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,5.0,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,90.0,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,17.9,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,103.0,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,months_approval_to_launch,Approval to launch,months,lower,9.8,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,21.1,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,rep_turnover_pct,Annual rep turnover,%,lower,16.9,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.31,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,ai_adoption_score,AI adoption score,points,higher,35.0,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.1,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,35.6,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,field_force_size,Field force size,reps,context,152.0,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,28.3,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,112.0,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,22.9,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,19.0,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,months_approval_to_launch,Approval to launch,months,lower,10.3,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,26.4,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,rep_turnover_pct,Annual rep turnover,%,lower,18.4,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.59,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,ai_adoption_score,AI adoption score,points,higher,11.0,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.4,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,22.8,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,field_force_size,Field force size,reps,context,130.0,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,16.6,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,79.0,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,20.8,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,16.0,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,months_approval_to_launch,Approval to launch,months,lower,5.2,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,20.3,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,rep_turnover_pct,Annual rep turnover,%,lower,17.0,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.42,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,ai_adoption_score,AI adoption score,points,higher,55.0,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.1,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,33.8,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,field_force_size,Field force size,reps,context,574.0,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,31.4,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,93.0,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,21.1,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,99.0,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,months_approval_to_launch,Approval to launch,months,lower,8.3,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,16.5,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,rep_turnover_pct,Annual rep turnover,%,lower,16.7,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.45,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,88.0,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.9,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,51.2,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,field_force_size,Field force size,reps,context,2653.0,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,34.4,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,99.0,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,15.0,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,293.0,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,6.7,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,20.7,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,8.2,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,7.82,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,ai_adoption_score,AI adoption score,points,higher,29.0,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.5,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,25.7,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,field_force_size,Field force size,reps,context,4674.0,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,24.9,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,100.0,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,10.6,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,443.0,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,months_approval_to_launch,Approval to launch,months,lower,5.2,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,19.8,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,rep_turnover_pct,Annual rep turnover,%,lower,11.8,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,8.02,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,ai_adoption_score,AI adoption score,points,higher,5.0,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,4.3,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,14.3,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,field_force_size,Field force size,reps,context,40.0,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,7.7,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,72.0,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,25.4,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,12.0,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,months_approval_to_launch,Approval to launch,months,lower,12.4,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,20.9,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,rep_turnover_pct,Annual rep turnover,%,lower,19.5,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.37,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,19.0,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,4.9,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,24.9,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,field_force_size,Field force size,reps,context,824.0,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,18.3,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,86.0,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,22.1,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,70.0,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,8.4,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,16.1,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,19.4,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.39,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,40.0,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.1,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,31.3,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,field_force_size,Field force size,reps,context,432.0,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,21.9,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,116.0,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,21.7,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,127.0,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,6.9,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,23.8,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,15.3,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,6.82,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,55.0,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.2,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,32.7,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,field_force_size,Field force size,reps,context,178.0,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,20.0,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,94.0,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,17.7,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,18.0,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,8.3,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,23.0,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,11.3,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.18,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,ai_adoption_score,AI adoption score,points,higher,44.0,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.0,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,32.4,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,field_force_size,Field force size,reps,context,112.0,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,24.9,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,93.0,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,19.1,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,15.0,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,months_approval_to_launch,Approval to launch,months,lower,12.5,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,18.0,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,rep_turnover_pct,Annual rep turnover,%,lower,10.8,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.74,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,ai_adoption_score,AI adoption score,points,higher,42.0,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.0,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,40.1,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,field_force_size,Field force size,reps,context,231.0,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,31.9,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,87.0,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,22.5,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,93.0,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,months_approval_to_launch,Approval to launch,months,lower,12.2,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,24.4,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,rep_turnover_pct,Annual rep turnover,%,lower,9.9,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,5.75,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,ai_adoption_score,AI adoption score,points,higher,9.0,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.3,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,18.9,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,field_force_size,Field force size,reps,context,212.0,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,12.0,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,79.0,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,18.1,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,medical_affairs_headcount,Medical affairs headcount,FTE,context,35.0,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,months_approval_to_launch,Approval to launch,months,lower,12.5,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,28.8,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,rep_turnover_pct,Annual rep turnover,%,lower,12.8,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.42,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,ai_adoption_score,AI adoption score,points,higher,16.0,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.0,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,8.0,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,field_force_size,Field force size,reps,context,1100.0,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,5.0,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,68.0,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,12.0,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,178.0,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,months_approval_to_launch,Approval to launch,months,lower,16.2,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,23.0,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,rep_turnover_pct,Annual rep turnover,%,lower,17.2,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,5.91,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,ai_adoption_score,AI adoption score,points,higher,39.0,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.5,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,34.7,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,field_force_size,Field force size,reps,context,358.0,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,24.5,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,103.0,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,17.3,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,59.0,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,months_approval_to_launch,Approval to launch,months,lower,7.9,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,14.9,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,rep_turnover_pct,Annual rep turnover,%,lower,17.3,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.39,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,ai_adoption_score,AI adoption score,points,higher,45.0,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.6,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,36.1,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,field_force_size,Field force size,reps,context,1759.0,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,21.3,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,108.0,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,12.9,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,635.0,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,months_approval_to_launch,Approval to launch,months,lower,9.1,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,21.3,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,rep_turnover_pct,Annual rep turnover,%,lower,12.7,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,12.0,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,ai_adoption_score,AI adoption score,points,higher,71.0,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.8,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,31.8,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,field_force_size,Field force size,reps,context,564.0,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,22.9,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,119.0,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,17.1,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,51.0,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,months_approval_to_launch,Approval to launch,months,lower,7.0,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,19.6,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,rep_turnover_pct,Annual rep turnover,%,lower,7.2,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.72,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,ai_adoption_score,AI adoption score,points,higher,58.0,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,calls_per_rep_per_day,Calls per rep per day,calls,higher,4.3,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,36.7,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,field_force_size,Field force size,reps,context,165.0,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,25.1,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,96.0,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,19.5,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,medical_affairs_headcount,Medical affairs headcount,FTE,context,18.0,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,months_approval_to_launch,Approval to launch,months,lower,10.2,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,12.2,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,rep_turnover_pct,Annual rep turnover,%,lower,14.1,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.38,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,ai_adoption_score,AI adoption score,points,higher,75.0,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.1,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,31.8,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,field_force_size,Field force size,reps,context,1804.0,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,18.6,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,111.0,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,12.0,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,368.0,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,months_approval_to_launch,Approval to launch,months,lower,6.2,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,19.0,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,rep_turnover_pct,Annual rep turnover,%,lower,11.6,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,6.27,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,ai_adoption_score,AI adoption score,points,higher,63.0,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,calls_per_rep_per_day,Calls per rep per day,calls,higher,4.5,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,52.0,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,field_force_size,Field force size,reps,context,1616.0,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,27.2,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,80.0,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,11.2,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,medical_affairs_headcount,Medical affairs headcount,FTE,context,343.0,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,months_approval_to_launch,Approval to launch,months,lower,12.5,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,24.8,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,rep_turnover_pct,Annual rep turnover,%,lower,17.2,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,10.98,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,ai_adoption_score,AI adoption score,points,higher,67.0,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.4,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,46.8,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,field_force_size,Field force size,reps,context,445.0,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,32.2,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,99.0,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,13.5,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,144.0,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,months_approval_to_launch,Approval to launch,months,lower,7.9,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,20.8,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,rep_turnover_pct,Annual rep turnover,%,lower,8.7,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,9.65,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,ai_adoption_score,AI adoption score,points,higher,45.0,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.2,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,33.2,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,field_force_size,Field force size,reps,context,123.0,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,21.9,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,109.0,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,26.2,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,20.0,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,months_approval_to_launch,Approval to launch,months,lower,7.2,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,22.3,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,rep_turnover_pct,Annual rep turnover,%,lower,13.6,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.42,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,ai_adoption_score,AI adoption score,points,higher,43.0,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.0,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,31.3,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,field_force_size,Field force size,reps,context,1108.0,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,11.2,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,100.0,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,16.0,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,107.0,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,months_approval_to_launch,Approval to launch,months,lower,9.7,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,13.8,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,rep_turnover_pct,Annual rep turnover,%,lower,19.3,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.37,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,ai_adoption_score,AI adoption score,points,higher,47.0,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.2,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,17.3,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,field_force_size,Field force size,reps,context,198.0,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,20.5,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,98.0,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,22.1,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,40.0,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,months_approval_to_launch,Approval to launch,months,lower,8.2,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,22.0,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,rep_turnover_pct,Annual rep turnover,%,lower,16.3,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.61,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,ai_adoption_score,AI adoption score,points,higher,43.0,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.4,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,27.3,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,field_force_size,Field force size,reps,context,158.0,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,22.9,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,107.0,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,19.4,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,16.0,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,months_approval_to_launch,Approval to launch,months,lower,7.8,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,25.8,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,rep_turnover_pct,Annual rep turnover,%,lower,16.3,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.09,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,ai_adoption_score,AI adoption score,points,higher,56.0,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.9,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,36.6,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,field_force_size,Field force size,reps,context,217.0,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,23.5,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,101.0,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,18.8,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,46.0,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,months_approval_to_launch,Approval to launch,months,lower,9.6,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,19.2,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,rep_turnover_pct,Annual rep turnover,%,lower,14.1,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.69,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,ai_adoption_score,AI adoption score,points,higher,63.0,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.7,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,28.4,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,field_force_size,Field force size,reps,context,1646.0,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,17.0,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,112.0,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,10.4,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,medical_affairs_headcount,Medical affairs headcount,FTE,context,701.0,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,months_approval_to_launch,Approval to launch,months,lower,7.2,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,23.8,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,rep_turnover_pct,Annual rep turnover,%,lower,13.7,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,12.0,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,ai_adoption_score,AI adoption score,points,higher,59.0,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.9,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,43.1,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,field_force_size,Field force size,reps,context,691.0,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,32.1,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,105.0,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,9.6,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,117.0,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,months_approval_to_launch,Approval to launch,months,lower,7.0,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,14.0,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,rep_turnover_pct,Annual rep turnover,%,lower,15.1,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,5.13,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,ai_adoption_score,AI adoption score,points,higher,21.0,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.1,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,42.9,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,field_force_size,Field force size,reps,context,623.0,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,27.5,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,88.0,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,13.8,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,medical_affairs_headcount,Medical affairs headcount,FTE,context,48.0,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,months_approval_to_launch,Approval to launch,months,lower,9.3,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,25.6,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,rep_turnover_pct,Annual rep turnover,%,lower,12.3,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.4,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,60.0,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.2,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,29.8,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,field_force_size,Field force size,reps,context,2521.0,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,33.0,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,106.0,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,8.1,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,300.0,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,6.3,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,16.6,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,15.0,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,9.1,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,ai_adoption_score,AI adoption score,points,higher,48.0,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.9,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,35.0,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,field_force_size,Field force size,reps,context,548.0,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,28.0,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,69.0,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,12.1,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,77.0,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,months_approval_to_launch,Approval to launch,months,lower,7.6,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,15.8,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,rep_turnover_pct,Annual rep turnover,%,lower,9.2,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.3,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,11.0,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.5,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,18.7,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,field_force_size,Field force size,reps,context,482.0,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,14.6,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,96.0,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,13.0,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,71.0,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,6.2,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,21.3,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,17.7,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,7.86,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,ai_adoption_score,AI adoption score,points,higher,24.0,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.4,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,29.5,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,field_force_size,Field force size,reps,context,76.0,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,17.1,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,45.0,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,25.5,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,11.0,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,months_approval_to_launch,Approval to launch,months,lower,14.9,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,13.5,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,rep_turnover_pct,Annual rep turnover,%,lower,18.2,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.4,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,ai_adoption_score,AI adoption score,points,higher,28.0,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.0,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,12.8,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,field_force_size,Field force size,reps,context,184.0,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,15.2,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,68.0,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,20.1,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,27.0,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,months_approval_to_launch,Approval to launch,months,lower,9.0,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,27.8,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,rep_turnover_pct,Annual rep turnover,%,lower,15.5,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.78,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,20.0,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.5,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,14.7,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,field_force_size,Field force size,reps,context,577.0,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,12.8,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,90.0,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,20.4,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,79.0,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,8.0,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,16.2,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,17.7,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.85,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,39.0,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.7,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,39.7,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,field_force_size,Field force size,reps,context,319.0,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,29.3,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,100.0,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,16.9,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,137.0,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,7.8,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,23.5,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,12.9,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,12.0,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,ai_adoption_score,AI adoption score,points,higher,77.0,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.5,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,33.4,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,field_force_size,Field force size,reps,context,399.0,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,24.8,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,93.0,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,18.2,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,162.0,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,months_approval_to_launch,Approval to launch,months,lower,6.1,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,21.0,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,rep_turnover_pct,Annual rep turnover,%,lower,9.2,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,10.37,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,ai_adoption_score,AI adoption score,points,higher,64.0,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.6,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,29.4,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,field_force_size,Field force size,reps,context,2591.0,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,21.7,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,99.0,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,8.6,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,974.0,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,months_approval_to_launch,Approval to launch,months,lower,4.5,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,15.9,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,rep_turnover_pct,Annual rep turnover,%,lower,11.1,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,12.0,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,ai_adoption_score,AI adoption score,points,higher,52.0,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.5,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,33.4,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,field_force_size,Field force size,reps,context,503.0,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,22.5,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,112.0,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,17.6,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,220.0,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,months_approval_to_launch,Approval to launch,months,lower,8.6,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,24.6,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,rep_turnover_pct,Annual rep turnover,%,lower,10.4,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,8.06,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,43.0,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.9,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,38.3,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,field_force_size,Field force size,reps,context,592.0,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,31.1,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,102.0,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,20.4,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,45.0,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,5.0,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,22.3,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,13.9,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.1,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,ai_adoption_score,AI adoption score,points,higher,70.0,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.0,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,49.8,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,field_force_size,Field force size,reps,context,838.0,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,39.1,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,133.0,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,15.6,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,80.0,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,months_approval_to_launch,Approval to launch,months,lower,5.5,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,18.1,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,rep_turnover_pct,Annual rep turnover,%,lower,8.9,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.91,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,ai_adoption_score,AI adoption score,points,higher,23.0,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.2,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,29.3,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,field_force_size,Field force size,reps,context,73.0,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,18.5,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,91.0,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,23.6,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,9.0,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,months_approval_to_launch,Approval to launch,months,lower,9.3,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,23.0,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,rep_turnover_pct,Annual rep turnover,%,lower,18.3,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.22,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,ai_adoption_score,AI adoption score,points,higher,38.0,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.9,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,32.7,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,field_force_size,Field force size,reps,context,119.0,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,24.9,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,108.0,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,23.0,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,21.0,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,months_approval_to_launch,Approval to launch,months,lower,7.6,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,24.3,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,rep_turnover_pct,Annual rep turnover,%,lower,10.1,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.66,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,ai_adoption_score,AI adoption score,points,higher,50.0,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.1,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,38.9,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,field_force_size,Field force size,reps,context,585.0,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,27.6,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,117.0,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,14.1,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,104.0,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,months_approval_to_launch,Approval to launch,months,lower,7.2,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,15.4,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,rep_turnover_pct,Annual rep turnover,%,lower,11.8,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,10.36,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,ai_adoption_score,AI adoption score,points,higher,18.0,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.7,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,19.5,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,field_force_size,Field force size,reps,context,115.0,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,14.3,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,91.0,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,17.6,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,29.0,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,months_approval_to_launch,Approval to launch,months,lower,8.5,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,31.0,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,rep_turnover_pct,Annual rep turnover,%,lower,15.0,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.51,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,49.0,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.1,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,35.4,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,field_force_size,Field force size,reps,context,196.0,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,26.2,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,77.0,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,14.7,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,81.0,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,10.5,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,20.3,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,19.0,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,7.32,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,ai_adoption_score,AI adoption score,points,higher,41.0,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,8.1,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,20.3,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,field_force_size,Field force size,reps,context,1496.0,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,6.9,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,90.0,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,13.9,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,270.0,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,months_approval_to_launch,Approval to launch,months,lower,8.0,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,25.1,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,rep_turnover_pct,Annual rep turnover,%,lower,15.9,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,7.14,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,ai_adoption_score,AI adoption score,points,higher,20.0,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,4.7,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,20.7,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,field_force_size,Field force size,reps,context,121.0,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,12.9,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,94.0,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,21.8,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,28.0,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,months_approval_to_launch,Approval to launch,months,lower,6.8,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,28.6,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,rep_turnover_pct,Annual rep turnover,%,lower,16.0,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.37,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,ai_adoption_score,AI adoption score,points,higher,25.0,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.4,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,31.1,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,field_force_size,Field force size,reps,context,85.0,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,17.8,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,82.0,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,20.3,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,17.0,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,months_approval_to_launch,Approval to launch,months,lower,6.6,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,19.4,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,rep_turnover_pct,Annual rep turnover,%,lower,17.7,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.95,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,38.0,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.4,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,40.4,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,field_force_size,Field force size,reps,context,158.0,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,17.6,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,93.0,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,21.8,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,15.0,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,8.9,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,24.3,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,8.8,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,1.98,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,55.0,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.9,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,47.4,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,field_force_size,Field force size,reps,context,104.0,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,28.4,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,97.0,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,22.1,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,13.0,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,6.8,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,21.3,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,12.8,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.22,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,ai_adoption_score,AI adoption score,points,higher,20.0,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.1,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,15.2,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,field_force_size,Field force size,reps,context,949.0,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,10.9,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,102.0,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,17.4,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,105.0,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,months_approval_to_launch,Approval to launch,months,lower,8.3,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,19.6,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,rep_turnover_pct,Annual rep turnover,%,lower,20.9,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,5.01,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,ai_adoption_score,AI adoption score,points,higher,56.0,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.8,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,43.3,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,field_force_size,Field force size,reps,context,1449.0,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,28.5,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,104.0,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,20.3,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,110.0,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,months_approval_to_launch,Approval to launch,months,lower,6.4,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,16.0,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,rep_turnover_pct,Annual rep turnover,%,lower,13.2,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.57,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,ai_adoption_score,AI adoption score,points,higher,27.0,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.9,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,digital_share_marketing_pct,Digital share of marketing spend,%,higher,20.4,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,field_force_size,Field force size,reps,context,421.0,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,21.2,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,89.0,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,18.1,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,medical_affairs_headcount,Medical affairs headcount,FTE,context,147.0,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,months_approval_to_launch,Approval to launch,months,lower,8.4,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,23.1,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,rep_turnover_pct,Annual rep turnover,%,lower,15.0,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,12.0,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,ai_adoption_score,AI adoption score,points,higher,44.0,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.7,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,41.9,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,field_force_size,Field force size,reps,context,690.0,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,27.9,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,99.0,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,14.2,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,66.0,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,months_approval_to_launch,Approval to launch,months,lower,8.2,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,15.4,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,rep_turnover_pct,Annual rep turnover,%,lower,14.3,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.66,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,ai_adoption_score,AI adoption score,points,higher,46.0,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.7,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,digital_share_marketing_pct,Digital share of marketing spend,%,higher,23.9,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,field_force_size,Field force size,reps,context,789.0,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,15.8,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,103.0,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,21.1,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,medical_affairs_headcount,Medical affairs headcount,FTE,context,115.0,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,months_approval_to_launch,Approval to launch,months,lower,5.8,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,21.1,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,rep_turnover_pct,Annual rep turnover,%,lower,16.8,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.38,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,ai_adoption_score,AI adoption score,points,higher,40.0,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.0,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,27.7,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,field_force_size,Field force size,reps,context,4318.0,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,18.6,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,104.0,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,10.9,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,450.0,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,months_approval_to_launch,Approval to launch,months,lower,5.4,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,18.9,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,rep_turnover_pct,Annual rep turnover,%,lower,8.9,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.7,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,ai_adoption_score,AI adoption score,points,higher,35.0,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.8,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,36.9,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,field_force_size,Field force size,reps,context,142.0,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,31.8,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,96.0,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,22.0,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,47.0,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,months_approval_to_launch,Approval to launch,months,lower,5.5,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,26.4,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,rep_turnover_pct,Annual rep turnover,%,lower,8.5,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,6.33,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,ai_adoption_score,AI adoption score,points,higher,14.0,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.8,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,14.7,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,field_force_size,Field force size,reps,context,41.0,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,9.5,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,64.0,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,23.2,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,medical_affairs_headcount,Medical affairs headcount,FTE,context,19.0,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,months_approval_to_launch,Approval to launch,months,lower,14.6,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,22.7,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,rep_turnover_pct,Annual rep turnover,%,lower,18.0,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.91,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,ai_adoption_score,AI adoption score,points,higher,31.0,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,5.0,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,31.3,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,field_force_size,Field force size,reps,context,113.0,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,17.1,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,91.0,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,20.6,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,23.0,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,months_approval_to_launch,Approval to launch,months,lower,14.5,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,27.3,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,rep_turnover_pct,Annual rep turnover,%,lower,14.3,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,2.71,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,ai_adoption_score,AI adoption score,points,higher,43.0,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.4,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,28.9,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,field_force_size,Field force size,reps,context,990.0,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,22.3,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,90.0,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,11.9,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,108.0,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,months_approval_to_launch,Approval to launch,months,lower,7.5,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,18.7,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,rep_turnover_pct,Annual rep turnover,%,lower,18.7,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,3.93,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,ai_adoption_score,AI adoption score,points,higher,41.0,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,7.4,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,25.3,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,field_force_size,Field force size,reps,context,147.0,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,18.4,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,86.0,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,18.1,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,107.0,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,months_approval_to_launch,Approval to launch,months,lower,4.8,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,27.4,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,rep_turnover_pct,Annual rep turnover,%,lower,14.4,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,6.21,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,ai_adoption_score,AI adoption score,points,higher,45.0,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.2,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,46.0,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,field_force_size,Field force size,reps,context,140.0,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,31.9,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,110.0,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,15.7,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,39.0,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,months_approval_to_launch,Approval to launch,months,lower,5.2,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,28.2,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,rep_turnover_pct,Annual rep turnover,%,lower,8.6,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.67,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,ai_adoption_score,AI adoption score,points,higher,37.0,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,calls_per_rep_per_day,Calls per rep per day,calls,higher,6.0,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,digital_share_marketing_pct,Digital share of marketing spend,%,higher,32.2,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,field_force_size,Field force size,reps,context,605.0,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,hcp_digital_engagement_rate_pct,HCP digital engagement rate,%,higher,23.6,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,launch_uptake_vs_forecast_pct,Launch uptake vs forecast,%,higher,107.0,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,marketing_spend_pct_revenue,Marketing spend (% of revenue),%,context,19.1,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,medical_affairs_headcount,Medical affairs headcount,FTE,context,80.0,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,months_approval_to_launch,Approval to launch,months,lower,5.9,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,rd_spend_pct_revenue,R&D spend (% of revenue),%,context,19.9,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,rep_turnover_pct,Annual rep turnover,%,lower,10.2,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,revenue_per_rep_usd_m,Revenue per rep,USD m,higher,4.23,SIMULATED

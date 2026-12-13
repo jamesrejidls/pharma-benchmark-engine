@@ -11,6 +11,17 @@ DISCLAIMER = (
     "for demonstration. It does not describe any real organisation."
 )
 
+SUBMITTED_DISCLAIMER = (
+    "PEER DATA IS SIMULATED: all peer companies and numbers are artificially "
+    "generated. Your company's figures are shown as you entered them."
+)
+
+
+def disclaimer_for(company) -> str:
+    """The data label to print next to one company's results."""
+    return SUBMITTED_DISCLAIMER if company["company_id"] == "SUBMITTED" else DISCLAIMER
+
+
 # A peer group needs at least this many companies (not counting the company
 # being benchmarked), otherwise nothing about it is shown.
 MIN_PEERS = 5
