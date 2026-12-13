@@ -8,6 +8,12 @@ operational KPIs: quartiles, median, percentile rank and gap to the top quartile
 with charts, a plain-English summary, and PowerPoint and Excel scorecards.
 A company can also submit its own figures, by form or CSV upload.
 
+## Power BI dashboard
+
+![Power BI dashboard on simulated data](powerbi/dashboard.png)
+
+Details in [powerbi/README.md](powerbi/README.md).
+
 ## Setup (Windows, PowerShell)
 
 Needs Python 3.10 or newer. Run from the project folder:

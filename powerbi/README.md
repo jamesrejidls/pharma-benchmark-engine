@@ -6,6 +6,16 @@
 `kpi_long_SIMULATED.csv` has one row per company per KPI (90 companies x 12 KPIs
 = 1,080 rows). Regenerate it with `python scripts/export_powerbi.py`.
 
+## Dashboard
+
+![Power BI dashboard on simulated data](dashboard.png)
+
+`benchmark_dashboard.pbix` is a one-page dashboard built on this file: slicers for
+KPI, size band, therapy area and region; cards for the company count, Q1, median
+and Q3; and median charts by region and size band. Peer figures are blank when
+fewer than 5 companies match. If Power BI cannot find the CSV on your machine,
+change its path under **Transform data > Data source settings**.
+
 ## Columns
 
 | Column | Type | Description |
