@@ -1,0 +1,91 @@
+company_id,company_name,size_band,therapy_area,region,field_force_size,calls_per_rep_per_day,revenue_per_rep_usd_m,marketing_spend_pct_revenue,digital_share_marketing_pct,hcp_digital_engagement_rate_pct,months_approval_to_launch,launch_uptake_vs_forecast_pct,medical_affairs_headcount,ai_adoption_score,rd_spend_pct_revenue,rep_turnover_pct,data_label
+SIM-001,Simulated Pharma 001,Large,Oncology,Asia-Pacific,2186,5.1,6.39,12.0,39.2,29.5,3.8,106,695,79,22.3,8.6,SIMULATED
+SIM-002,Simulated Pharma 002,Mid,Neuroscience,Asia-Pacific,689,6.3,3.92,16.1,26.1,20.6,9.0,87,76,24,22.1,12.4,SIMULATED
+SIM-003,Simulated Pharma 003,Large,Immunology,Europe,3147,7.1,3.68,9.4,47.0,29.5,5.7,108,391,72,16.9,6.7,SIMULATED
+SIM-004,Simulated Pharma 004,Mid,Cardiometabolic,North America,841,6.9,3.29,14.1,36.4,30.6,8.0,100,76,66,12.9,12.5,SIMULATED
+SIM-005,Simulated Pharma 005,Small,Cardiometabolic,Asia-Pacific,172,6.7,3.77,17.9,36.4,22.2,11.7,100,22,23,24.0,14.7,SIMULATED
+SIM-006,Simulated Pharma 006,Large,Neuroscience,Europe,4032,5.1,5.61,18.6,36.7,25.3,5.3,99,509,49,20.1,10.7,SIMULATED
+SIM-007,Simulated Pharma 007,Large,Cardiometabolic,North America,4074,6.7,7.25,16.8,49.9,38.0,3.7,102,411,78,12.5,4.0,SIMULATED
+SIM-008,Simulated Pharma 008,Large,Oncology,North America,2994,5.9,5.74,11.6,18.6,14.1,5.8,106,819,48,23.6,9.7,SIMULATED
+SIM-009,Simulated Pharma 009,Small,Oncology,Asia-Pacific,108,5.6,4.41,20.1,23.6,8.8,10.7,71,23,17,24.2,19.1,SIMULATED
+SIM-010,Simulated Pharma 010,Mid,Rare disease,North America,184,7.0,10.13,14.8,24.0,27.0,7.4,103,100,41,24.3,12.3,SIMULATED
+SIM-011,Simulated Pharma 011,Mid,Rare disease,Latin America,304,7.6,9.32,11.9,32.2,34.6,7.2,102,120,63,26.2,14.4,SIMULATED
+SIM-012,Simulated Pharma 012,Large,Neuroscience,North America,4581,8.2,3.96,12.5,50.4,33.1,4.9,110,467,59,15.3,6.5,SIMULATED
+SIM-013,Simulated Pharma 013,Mid,Cardiometabolic,North America,2803,7.2,2.3,12.4,27.9,12.5,6.6,115,145,24,16.6,18.4,SIMULATED
+SIM-014,Simulated Pharma 014,Large,Rare disease,Asia-Pacific,2272,6.2,12.0,10.9,36.7,25.1,4.5,100,884,56,27.6,11.5,SIMULATED
+SIM-015,Simulated Pharma 015,Mid,Infectious disease,North America,594,6.9,4.76,12.6,48.3,32.9,5.9,133,80,85,18.4,12.0,SIMULATED
+SIM-016,Simulated Pharma 016,Small,Neuroscience,North America,127,6.6,1.89,19.9,26.2,17.5,10.1,85,12,21,21.7,23.2,SIMULATED
+SIM-017,Simulated Pharma 017,Mid,Immunology,Europe,295,6.1,4.26,18.5,19.3,11.5,10.0,74,71,33,18.8,20.0,SIMULATED
+SIM-018,Simulated Pharma 018,Small,Cardiometabolic,Asia-Pacific,289,6.3,2.56,20.8,36.7,26.8,9.4,94,31,24,15.8,14.1,SIMULATED
+SIM-019,Simulated Pharma 019,Large,Oncology,North America,2432,7.3,8.06,13.4,51.9,37.0,3.5,103,686,69,20.0,8.8,SIMULATED
+SIM-020,Simulated Pharma 020,Mid,Rare disease,North America,320,6.2,9.03,13.2,39.0,20.7,6.2,94,174,55,23.3,12.5,SIMULATED
+SIM-021,Simulated Pharma 021,Large,Immunology,Asia-Pacific,1184,5.9,6.94,16.5,50.9,37.2,7.3,110,328,76,21.7,12.4,SIMULATED
+SIM-022,Simulated Pharma 022,Mid,Oncology,Latin America,417,6.0,10.02,14.1,43.6,38.2,5.8,112,145,67,17.2,12.1,SIMULATED
+SIM-023,Simulated Pharma 023,Large,Cardiometabolic,Europe,2738,7.1,8.24,13.8,57.7,36.8,2.8,108,467,74,17.3,9.8,SIMULATED
+SIM-024,Simulated Pharma 024,Large,Immunology,North America,1394,6.5,7.24,13.7,43.5,29.3,3.3,124,261,73,17.6,15.6,SIMULATED
+SIM-025,Simulated Pharma 025,Large,Oncology,North America,1665,7.2,10.13,9.7,58.1,40.5,3.8,133,465,91,22.2,8.2,SIMULATED
+SIM-026,Simulated Pharma 026,Small,Infectious disease,North America,113,6.7,4.82,20.0,26.1,22.6,9.6,107,16,37,15.0,21.9,SIMULATED
+SIM-027,Simulated Pharma 027,Mid,Infectious disease,North America,819,5.4,3.31,17.9,12.7,5.0,9.8,90,103,24,21.1,16.9,SIMULATED
+SIM-028,Simulated Pharma 028,Small,Neuroscience,Europe,152,7.1,2.59,22.9,35.6,28.3,10.3,112,19,35,26.4,18.4,SIMULATED
+SIM-029,Simulated Pharma 029,Small,Cardiometabolic,North America,130,6.4,3.42,20.8,22.8,16.6,5.2,79,16,11,20.3,17.0,SIMULATED
+SIM-030,Simulated Pharma 030,Mid,Neuroscience,Europe,574,5.1,4.45,21.1,33.8,31.4,8.3,93,99,55,16.5,16.7,SIMULATED
+SIM-031,Simulated Pharma 031,Large,Immunology,Asia-Pacific,2653,7.9,7.82,15.0,51.2,34.4,6.7,99,293,88,20.7,8.2,SIMULATED
+SIM-032,Simulated Pharma 032,Large,Neuroscience,Europe,4674,5.5,8.02,10.6,25.7,24.9,5.2,100,443,29,19.8,11.8,SIMULATED
+SIM-033,Simulated Pharma 033,Small,Oncology,North America,40,4.3,3.37,25.4,14.3,7.7,12.4,72,12,5,20.9,19.5,SIMULATED
+SIM-034,Simulated Pharma 034,Mid,Cardiometabolic,Asia-Pacific,824,4.9,2.39,22.1,24.9,18.3,8.4,86,70,19,16.1,19.4,SIMULATED
+SIM-035,Simulated Pharma 035,Mid,Oncology,Asia-Pacific,432,5.1,6.82,21.7,31.3,21.9,6.9,116,127,40,23.8,15.3,SIMULATED
+SIM-036,Simulated Pharma 036,Small,Immunology,Asia-Pacific,178,6.2,2.18,17.7,32.7,20.0,8.3,94,18,55,23.0,11.3,SIMULATED
+SIM-037,Simulated Pharma 037,Small,Cardiometabolic,North America,112,6.0,2.74,19.1,32.4,24.9,12.5,93,15,44,18.0,10.8,SIMULATED
+SIM-038,Simulated Pharma 038,Mid,Oncology,North America,231,6.0,5.75,22.5,40.1,31.9,12.2,87,93,42,24.4,9.9,SIMULATED
+SIM-039,Simulated Pharma 039,Small,Oncology,Latin America,212,6.3,2.42,18.1,18.9,12.0,12.5,79,35,9,28.8,12.8,SIMULATED
+SIM-040,Simulated Pharma 040,Mid,Immunology,Europe,1100,6.0,5.91,12.0,8.0,5.0,16.2,68,178,16,23.0,17.2,SIMULATED
+SIM-041,Simulated Pharma 041,Mid,Oncology,North America,358,6.5,3.39,17.3,34.7,24.5,7.9,103,59,39,14.9,17.3,SIMULATED
+SIM-042,Simulated Pharma 042,Large,Rare disease,Europe,1759,6.6,12.0,12.9,36.1,21.3,9.1,108,635,45,21.3,12.7,SIMULATED
+SIM-043,Simulated Pharma 043,Mid,Immunology,Europe,564,6.8,3.72,17.1,31.8,22.9,7.0,119,51,71,19.6,7.2,SIMULATED
+SIM-044,Simulated Pharma 044,Small,Cardiometabolic,Latin America,165,4.3,2.38,19.5,36.7,25.1,10.2,96,18,58,12.2,14.1,SIMULATED
+SIM-045,Simulated Pharma 045,Large,Immunology,North America,1804,6.1,6.27,12.0,31.8,18.6,6.2,111,368,75,19.0,11.6,SIMULATED
+SIM-046,Simulated Pharma 046,Large,Oncology,Latin America,1616,4.5,10.98,11.2,52.0,27.2,12.5,80,343,63,24.8,17.2,SIMULATED
+SIM-047,Simulated Pharma 047,Mid,Rare disease,North America,445,6.4,9.65,13.5,46.8,32.2,7.9,99,144,67,20.8,8.7,SIMULATED
+SIM-048,Simulated Pharma 048,Small,Immunology,Europe,123,6.2,4.42,26.2,33.2,21.9,7.2,109,20,45,22.3,13.6,SIMULATED
+SIM-049,Simulated Pharma 049,Mid,Infectious disease,Europe,1108,7.0,4.37,16.0,31.3,11.2,9.7,100,107,43,13.8,19.3,SIMULATED
+SIM-050,Simulated Pharma 050,Small,Oncology,North America,198,7.2,3.61,22.1,17.3,20.5,8.2,98,40,47,22.0,16.3,SIMULATED
+SIM-051,Simulated Pharma 051,Small,Immunology,North America,158,6.4,3.09,19.4,27.3,22.9,7.8,107,16,43,25.8,16.3,SIMULATED
+SIM-052,Simulated Pharma 052,Small,Immunology,Europe,217,5.9,3.69,18.8,36.6,23.5,9.6,101,46,56,19.2,14.1,SIMULATED
+SIM-053,Simulated Pharma 053,Large,Rare disease,Latin America,1646,6.7,12.0,10.4,28.4,17.0,7.2,112,701,63,23.8,13.7,SIMULATED
+SIM-054,Simulated Pharma 054,Mid,Immunology,Europe,691,5.9,5.13,9.6,43.1,32.1,7.0,105,117,59,14.0,15.1,SIMULATED
+SIM-055,Simulated Pharma 055,Mid,Immunology,Latin America,623,6.1,3.4,13.8,42.9,27.5,9.3,88,48,21,25.6,12.3,SIMULATED
+SIM-056,Simulated Pharma 056,Large,Cardiometabolic,Asia-Pacific,2521,7.2,9.1,8.1,29.8,33.0,6.3,106,300,60,16.6,15.0,SIMULATED
+SIM-057,Simulated Pharma 057,Mid,Cardiometabolic,Europe,548,5.9,3.3,12.1,35.0,28.0,7.6,69,77,48,15.8,9.2,SIMULATED
+SIM-058,Simulated Pharma 058,Mid,Immunology,Asia-Pacific,482,6.5,7.86,13.0,18.7,14.6,6.2,96,71,11,21.3,17.7,SIMULATED
+SIM-059,Simulated Pharma 059,Small,Cardiometabolic,North America,76,6.4,2.4,25.5,29.5,17.1,14.9,45,11,24,13.5,18.2,SIMULATED
+SIM-060,Simulated Pharma 060,Small,Oncology,North America,184,5.0,2.78,20.1,12.8,15.2,9.0,68,27,28,27.8,15.5,SIMULATED
+SIM-061,Simulated Pharma 061,Mid,Infectious disease,Asia-Pacific,577,6.5,3.85,20.4,14.7,12.8,8.0,90,79,20,16.2,17.7,SIMULATED
+SIM-062,Simulated Pharma 062,Mid,Rare disease,Asia-Pacific,319,6.7,12.0,16.9,39.7,29.3,7.8,100,137,39,23.5,12.9,SIMULATED
+SIM-063,Simulated Pharma 063,Mid,Oncology,North America,399,6.5,10.37,18.2,33.4,24.8,6.1,93,162,77,21.0,9.2,SIMULATED
+SIM-064,Simulated Pharma 064,Large,Immunology,Europe,2591,5.6,12.0,8.6,29.4,21.7,4.5,99,974,64,15.9,11.1,SIMULATED
+SIM-065,Simulated Pharma 065,Mid,Oncology,Europe,503,5.5,8.06,17.6,33.4,22.5,8.6,112,220,52,24.6,10.4,SIMULATED
+SIM-066,Simulated Pharma 066,Mid,Neuroscience,Asia-Pacific,592,5.9,2.1,20.4,38.3,31.1,5.0,102,45,43,22.3,13.9,SIMULATED
+SIM-067,Simulated Pharma 067,Mid,Cardiometabolic,Europe,838,7.0,2.91,15.6,49.8,39.1,5.5,133,80,70,18.1,8.9,SIMULATED
+SIM-068,Simulated Pharma 068,Small,Neuroscience,Europe,73,5.2,3.22,23.6,29.3,18.5,9.3,91,9,23,23.0,18.3,SIMULATED
+SIM-069,Simulated Pharma 069,Small,Neuroscience,North America,119,6.9,2.66,23.0,32.7,24.9,7.6,108,21,38,24.3,10.1,SIMULATED
+SIM-070,Simulated Pharma 070,Mid,Infectious disease,Europe,585,5.1,10.36,14.1,38.9,27.6,7.2,117,104,50,15.4,11.8,SIMULATED
+SIM-071,Simulated Pharma 071,Small,Oncology,Europe,115,5.7,3.51,17.6,19.5,14.3,8.5,91,29,18,31.0,15.0,SIMULATED
+SIM-072,Simulated Pharma 072,Mid,Rare disease,Asia-Pacific,196,6.1,7.32,14.7,35.4,26.2,10.5,77,81,49,20.3,19.0,SIMULATED
+SIM-073,Simulated Pharma 073,Large,Oncology,Europe,1496,8.1,7.14,13.9,20.3,6.9,8.0,90,270,41,25.1,15.9,SIMULATED
+SIM-074,Simulated Pharma 074,Small,Oncology,North America,121,4.7,3.37,21.8,20.7,12.9,6.8,94,28,20,28.6,16.0,SIMULATED
+SIM-075,Simulated Pharma 075,Small,Immunology,North America,85,7.4,2.95,20.3,31.1,17.8,6.6,82,17,25,19.4,17.7,SIMULATED
+SIM-076,Simulated Pharma 076,Small,Cardiometabolic,Asia-Pacific,158,6.4,1.98,21.8,40.4,17.6,8.9,93,15,38,24.3,8.8,SIMULATED
+SIM-077,Simulated Pharma 077,Small,Infectious disease,Asia-Pacific,104,6.9,4.22,22.1,47.4,28.4,6.8,97,13,55,21.3,12.8,SIMULATED
+SIM-078,Simulated Pharma 078,Mid,Infectious disease,North America,949,6.1,5.01,17.4,15.2,10.9,8.3,102,105,20,19.6,20.9,SIMULATED
+SIM-079,Simulated Pharma 079,Mid,Cardiometabolic,North America,1449,6.8,2.57,20.3,43.3,28.5,6.4,104,110,56,16.0,13.2,SIMULATED
+SIM-080,Simulated Pharma 080,Large,Rare disease,Europe,421,5.9,12.0,18.1,20.4,21.2,8.4,89,147,27,23.1,15.0,SIMULATED
+SIM-081,Simulated Pharma 081,Mid,Cardiometabolic,North America,690,7.7,4.66,14.2,41.9,27.9,8.2,99,66,44,15.4,14.3,SIMULATED
+SIM-082,Simulated Pharma 082,Mid,Immunology,Asia-Pacific,789,5.7,3.38,21.1,23.9,15.8,5.8,103,115,46,21.1,16.8,SIMULATED
+SIM-083,Simulated Pharma 083,Large,Cardiometabolic,North America,4318,7.0,4.7,10.9,27.7,18.6,5.4,104,450,40,18.9,8.9,SIMULATED
+SIM-084,Simulated Pharma 084,Small,Rare disease,North America,142,5.8,6.33,22.0,36.9,31.8,5.5,96,47,35,26.4,8.5,SIMULATED
+SIM-085,Simulated Pharma 085,Small,Oncology,Latin America,41,5.8,3.91,23.2,14.7,9.5,14.6,64,19,14,22.7,18.0,SIMULATED
+SIM-086,Simulated Pharma 086,Small,Oncology,North America,113,5.0,2.71,20.6,31.3,17.1,14.5,91,23,31,27.3,14.3,SIMULATED
+SIM-087,Simulated Pharma 087,Mid,Cardiometabolic,North America,990,6.4,3.93,11.9,28.9,22.3,7.5,90,108,43,18.7,18.7,SIMULATED
+SIM-088,Simulated Pharma 088,Mid,Rare disease,North America,147,7.4,6.21,18.1,25.3,18.4,4.8,86,107,41,27.4,14.4,SIMULATED
+SIM-089,Simulated Pharma 089,Small,Rare disease,North America,140,6.2,4.67,15.7,46.0,31.9,5.2,110,39,45,28.2,8.6,SIMULATED
+SIM-090,Simulated Pharma 090,Mid,Neuroscience,North America,605,6.0,4.23,19.1,32.2,23.6,5.9,107,80,37,19.9,10.2,SIMULATED

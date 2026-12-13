@@ -5,3 +5,4 @@ __pycache__/
 .env
 PROGRESS.md
 .streamlit/secrets.toml
+.claude/
